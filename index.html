@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💝 A Special Gift For You</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+     Secret Entry Modal 
+    <div id="secretModal" class="modal active">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="sparkle">✨</div>
+                <h2>A Special Question</h2>
+                <div class="sparkle">✨</div>
+            </div>
+            <p class="modal-question">What is your favourite drink?</p>
+            <input type="text" id="secretAnswer" placeholder="Type your answer..." autocomplete="off">
+            <p id="errorMessage" class="error-message"></p>
+            <button id="submitAnswer" class="btn-primary">
+                <span>Enter</span>
+                <div class="btn-shine"></div>
+            </button>
+        </div>
+    </div>
+
+     Navigation 
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">💝</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#memory-jar" class="nav-link">Memory Jar</a></li>
+                <li><a href="#moments" class="nav-link">Our Moments</a></li>
+                <li><a href="#letters" class="nav-link">Letters</a></li>
+            </ul>
+        </div>
+    </nav>
+
+     Home Section 
+    <section id="home" class="section home-section">
+        <div class="animated-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="home-content">
+            <div class="welcome-badge">
+                <span class="badge-icon">💖</span>
+                <span>Something Special For You</span>
+            </div>
+            <h1 class="home-title">
+                <span class="title-line">Hey</span>
+                <span class="title-line gradient-text">Beautiful! 🌟</span>
+            </h1>
+            <p class="home-subtitle">
+                🔒 Got a chance to make u feel special 
+            </p>
+            
+            <div class="countdown-container">
+                <div class="countdown-label">Time Since We Met</div>
+                <div class="countdown-grid">
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="days">0</div>
+                        <div class="countdown-unit">Days</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="hours">0</div>
+                        <div class="countdown-unit">Hours</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="minutes">0</div>
+                        <div class="countdown-unit">Minutes</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="seconds">0</div>
+                        <div class="countdown-unit">Seconds</div>
+                    </div>
+                </div>
+                <p class="countdown-note">🎯aa raha hu milne jald he </p>
+            </div>
+
+            <button class="scroll-btn" onclick="scrollToSection('memory-jar')">
+                <span>Explore More</span>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+                </svg>
+            </button>
+        </div>
+    </section>
+
+      
+    <section id="memory-jar" class="section memory-section">
+        <div class="section-header">
+            <h2 class="section-title gradient-text">Memory Jar 🫙</h2>
+            <p class="section-subtitle">Click the jar to reveal a special memory!</p>
+        </div>
+        
+        <div class="memory-jar-container">
+            <div class="jar-wrapper" id="memoryJar">
+                <div class="jar">
+                    <div class="jar-lid"></div>
+                    <div class="jar-body">
+                        <div class="jar-shine"></div>
+                        <div class="memory-papers">
+                            <div class="paper paper-1"></div>
+                            <div class="paper paper-2"></div>
+                            <div class="paper paper-3"></div>
+                            <div class="paper paper-4"></div>
+                        </div>
+                    </div>
+                    <div class="jar-label">Click Me!</div>
+                </div>
+                <div class="sparkles">
+                    <div class="sparkle-particle"></div>
+                    <div class="sparkle-particle"></div>
+                    <div class="sparkle-particle"></div>
+                </div>
+            </div>
+
+            <div class="memory-display" id="memoryDisplay">
+                <div class="memory-card">
+                    <div class="memory-icon">💭</div>
+                    <p class="memory-text" id="memoryText">Click the jar to see a memory!</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="personalization-note">
+            💝remember words cannot express everthing ...
+            
+        </div>
+    </section>
+
+    <section id="moments" class="section moments-section">
+        <div class="section-header">
+            <h2 class="section-title gradient-text">Our Moments 📸</h2>
+            <p class="section-subtitle">Beautiful memories we've shared together</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery">
+             
+        </div>
+
+        <div class="personalization-note">
+            📷Lets create more memories 
+        </div>
+    </section>
+
+    <section id="letters" class="section letters-section">
+        <div class="section-header">
+            <h2 class="section-title gradient-text">Letters For You 💌</h2>
+            <p class="section-subtitle">Open these when you need them most</p>
+        </div>
+
+        <div class="letters-grid" id="lettersGrid">
+             
+        </div>
+
+        <div class="personalization-note">
+            💌If nothing goes well u are confused just come back to me anytime and at any condition (home)
+        </div>
+    </section>
+
+     Letter Modal 
+    <div id="letterModal" class="modal">
+        <div class="modal-content letter-modal-content">
+            <button class="close-btn" onclick="closeLetterModal()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <div class="letter-header">
+                <h3 id="letterTitle"></h3>
+            </div>
+            <div class="letter-body">
+                <p id="letterContent"></p>
+            </div>
+        </div>
+    </div>
+
+     Media Modal 
+    <div id="mediaModal" class="modal">
+        <div class="modal-content media-modal-content">
+            <button class="close-btn" onclick="closeMediaModal()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12"/>
+                </svg>
+            </button>
+            <div id="mediaContainer"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
